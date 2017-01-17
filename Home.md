@@ -179,4 +179,4 @@ Run Ansible with created inventory file (inside the new repo)
      ansible-playbook -i inventory appformix_openstack.yml
 ***
 
-                    For Support: AppFormix-Support <AppFormix-Support@juniper.net>
+                  For Support: AppFormix-Support <AppFormix-Support@juniper.net>
