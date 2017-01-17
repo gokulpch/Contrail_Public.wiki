@@ -106,8 +106,21 @@ Ensure that all the hosts mentioned in the inventory file are reachable from App
      export ANSIBLE_HOST_KEY_CHECKING=False   # Eliminates interactive experience prompting for Known_Hosts
 
      ansible -i inventory -m ping all         # Pings all the hosts in the inventory file
-
 ***
+At top-level of the distribution, create a directory called ‘group_vars’
+
+    mkdir group_vars
+***
+In that directory, create a file ‘appformix_controller’.  Add the following:
+ 
+    appformix_docker_registry: docker-eng.appformix.juniper.net/    #Docker registry info to pull images
+    appformix_license: path/to/appformix-internal-2.0.sig    #License Provided
+***
+Edit /etc/hosts and add the following entry:
+
+    10.87.68.125 docker-eng.appformix.juniper.net
+***
+
 Copy "openrc" file from openstack controller node (/etc/contrail/openstackrc) to the Appformix-Controller to authenticate adapter to access admin priviliges over controller services
 
 
