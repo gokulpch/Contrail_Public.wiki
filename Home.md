@@ -116,11 +116,15 @@ In that directory, create a file ‘appformix_controller’.  Add the following:
     appformix_docker_registry: docker-eng.appformix.juniper.net/    #Docker registry info to pull images
     appformix_license: path/to/appformix-internal-2.0.sig    #License Provided
 ***
+To Enable Appformix Contrail_Plugins create a file named 'all' in 'group_vars' directory and add the following:
+
+    appformix_plugins:
+     - { plugin_info: 'certified_plugins/contrail_vrouter.json' }
+***
 Edit /etc/hosts and add the following entry:
 
     10.87.68.125 docker-eng.appformix.juniper.net
 ***
-
 Copy "openrc" file from openstack controller node (/etc/contrail/openstackrc) to the Appformix-Controller to authenticate adapter to access admin priviliges over controller services
 
 
