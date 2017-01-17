@@ -68,7 +68,7 @@ On the vRouter/Compute nodes where Appformix agent runs make sure that pyton vir
      pip install virtualenv
 
 ***
-Enable password less login to facilitate Appformix-Controller node with Ansible to install components on the nodes 
+Enable password less login to facilitate Appformix-Controller node with Ansible to install agents on the nodes. Run the same command on the appformix controller node as well.  
     
      ssh-keygen -t rsa           #Creates Keys
 
