@@ -139,3 +139,44 @@ Copy "openrc" file from openstack controller node (/etc/contrail/openstackrc) to
 Run Ansible with created inventory file
 
      ansible-playbook -i inventory appformix_openstack.yml
+
+# Upgrade
+
+### Pull the new repo and make any changes in the inventory as required
+
+***
+At top-level of the distribution, create a directory called ‘group_vars’
+
+    mkdir group_vars
+***
+In that directory, create a file ‘appformix_controller’.  Add the following:
+ 
+    appformix_docker_registry: docker-eng.appformix.juniper.net/    #Docker registry info to pull images
+    appformix_license: path/to/appformix-internal-2.0.sig    #License Provided
+***
+To Enable Appformix Contrail_Plugins create a file named 'all' in 'group_vars' directory and add the following:
+
+    appformix_plugins:
+     - { plugin_info: 'certified_plugins/contrail_vrouter.json' }
+***
+Edit /etc/hosts and add the following entry:
+
+    10.87.68.125 docker-eng.appformix.juniper.net
+***
+Source Openrc
+
+
+    root@control1:~# cat /etc/contrail/openstackrc
+    export OS_USERNAME=admin
+    export OS_PASSWORD=c0ntrail123
+    export OS_TENANT_NAME=admin
+    export OS_AUTH_URL=http://172.16.80.2:5000/v2.0/
+    export OS_NO_CACHE=1
+
+***
+Run Ansible with created inventory file (inside the new repo)
+
+     ansible-playbook -i inventory appformix_openstack.yml
+***
+
+                     For Support: AppFormix-Support <AppFormix-Support@juniper.net>
