@@ -111,10 +111,12 @@ At top-level of the distribution, create a directory called ‘group_vars’
 
     mkdir group_vars
 ***
-In that directory, create a file ‘appformix_controller’.  Add the following:
+In group_vars directory, create a file ‘appformix_controller’.  Add the following:
  
     appformix_docker_registry: docker-eng.appformix.juniper.net/    #Docker registry info to pull images
     appformix_license: path/to/appformix-internal-2.0.sig           #Location of License Provided
+
+Every Installation requires an authorized license file
 ***
 To Enable Appformix Contrail_Plugins create a file named 'all' in 'group_vars' directory and add the following:
 
