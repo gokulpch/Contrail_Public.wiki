@@ -1,4 +1,4 @@
-``# Appformix Installation and Configuration
+# Appformix Installation and Configuration
 
 ### Architecture
 
@@ -163,10 +163,8 @@ Edit /etc/hosts and add the following entry:
 
     10.87.68.125 docker-eng.appformix.juniper.net
 ***
-Source Openrc
+Source Openrc File
 
-
-    root@control1:~# cat /etc/contrail/openstackrc
     export OS_USERNAME=admin
     export OS_PASSWORD=c0ntrail123
     export OS_TENANT_NAME=admin
