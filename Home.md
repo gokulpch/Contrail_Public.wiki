@@ -1,4 +1,4 @@
-# <div style="font-size:12pt;color:red;">Appformix Installation and Configuration</div>
+# Appformix Installation and Configuration
 
 ### Architecture
 
