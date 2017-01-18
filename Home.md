@@ -174,7 +174,7 @@ Source Openrc File
     export OS_NO_CACHE=1
 
 ***
-<span style="color:#FF0000"> Run Ansible with created inventory file (inside the new repo)</span>
+<span style="color:#FF0000"> Run Ansible with created inventory file (inside the new repo) </span>
 
      ansible-playbook -i inventory appformix_openstack.yml
 ***
