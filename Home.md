@@ -1,4 +1,4 @@
-# Appformix Installation and Configuration
+# <div style="font-size:12pt;color:red;">Appformix Installation and Configuration</div>
 
 ### Architecture
 
@@ -174,7 +174,7 @@ Source Openrc File
     export OS_NO_CACHE=1
 
 ***
-<div style="font-size:12pt;color:red;">Run Ansible with created inventory file (inside the new repo)</div>
+Run Ansible with created inventory file (inside the new repo)
 
      ansible-playbook -i inventory appformix_openstack.yml
 ***
