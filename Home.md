@@ -70,7 +70,7 @@ On the vRouter/Compute nodes where Appformix agent runs make sure that pyton vir
 ***
 Enable password less login to facilitate Appformix-Controller node with Ansible to install agents on the nodes. Run the same command on the appformix controller node as well.  
     
-     ssh-keygen -t rsa           #Creates Keys
+     ssh-keygen -t rsa   #Creates Keys
 
      ssh-copy-id -i ~/.ssh/id_rsa.pub <target_host>    #Copies key from the node to other hosts
 
@@ -114,7 +114,7 @@ At top-level of the distribution, create a directory called ‘group_vars’
 In that directory, create a file ‘appformix_controller’.  Add the following:
  
     appformix_docker_registry: docker-eng.appformix.juniper.net/    #Docker registry info to pull images
-    appformix_license: path/to/appformix-internal-2.0.sig    #License Provided
+    appformix_license: path/to/appformix-internal-2.0.sig           #Location of License Provided
 ***
 To Enable Appformix Contrail_Plugins create a file named 'all' in 'group_vars' directory and add the following:
 
