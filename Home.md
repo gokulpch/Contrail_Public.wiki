@@ -183,3 +183,17 @@ Run Ansible with created inventory file (inside the new repo)
 
      ansible-playbook -i inventory appformix_openstack.yml
 ***
+
+# Add Appformix Users
+
+***
+In groupvars/all add the user information block and run the ansible to install the changes
+
+    appformix_infrastructure_view_roles:
+    - 'admin'
+    - 'appformix-user'
+***
+Run the Install:
+
+    ansible-playbook -i inventory appformix_openstack.yml -f <number_of_nodes_to_run_in_parallel>
+
