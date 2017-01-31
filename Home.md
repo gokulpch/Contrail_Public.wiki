@@ -122,6 +122,11 @@ To Enable Appformix Contrail_Plugins create a file named 'all' in 'group_vars' d
 
     appformix_plugins:
      - { plugin_info: 'certified_plugins/contrail_vrouter.json' }
+
+    From 2.2, there are additional plugins available in certified_plugins
+     appformix_plugins:
+        - { plugin_info: 'certified_plugins/contrail_vrouter.json' }
+        - { plugin_info: 'certified_plugins/cassandra_node_usage.json' }
 ***
 Edit /etc/hosts and add the following entry:
 
